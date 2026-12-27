@@ -120,6 +120,7 @@ Rule: open-source or source-available with repo; commercial API-only noted as su
 - [E2B](https://github.com/e2b-dev/e2b) (Apache-2.0) — Isolated cloud sandboxes for agent-generated code (self-hostable).
 - [LLM Guard](https://github.com/protectai/llm-guard) (MIT, archived 2026-07) — Input/output scanners (injection, secrets, URLs, code). Pin version.
 - [Rebuff](https://github.com/protectai/rebuff) (Apache-2.0, archived 2025-05) — Self-hardening injection detector (heuristics + LLM + VectorDB + canary tokens). Pin version.
+- [AIGov Core](https://github.com/AIGovDev/aigov-core) (AIGovDev, AGPL-3.0) (new — evaluate) — Deterministic runtime authorization for registered agent tool calls with verifiable evidence.
 - [mcp-guardian](https://github.com/cyberranger93/mcp-guardian) (MIT, new) — Local MCP firewall/proxy + scanner + audit + redaction + CI action.
 - [mcp-shield](https://github.com/thuggeelya/mcp-shield) (Apache-2.0, new) — Bandit-for-MCP scanner (0–100 score) + deny/allow proxy + SARIF.
 - [Cordum](https://github.com/cordum-io/cordum) (BUSL-1.1, source-available, NOT OSI open-source) — Control plane: policy kernel + human approvals + MCP gateway + audit.
